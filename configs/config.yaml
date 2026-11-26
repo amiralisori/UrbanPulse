@@ -1,0 +1,14 @@
+project:
+  name: UrbanPulse
+  version: 0.1.0
+  description: Urban Mobility Intelligence and Prediction System
+
+environment:
+  random_state: 42
+  debug: true
+
+paths:
+  raw_data: data/raw
+  interim_data: data/interim
+  processed_data: data/processed
+  reports: reports
