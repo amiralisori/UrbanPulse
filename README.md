@@ -31,13 +31,21 @@ Core Technologies
 Project Architecture
 
 UrbanPulse/
+
 ├── configs/
+
 ├── data/
+
 ├── notebooks/
+
 ├── src/
+
 ├── tests/
+
 ├── reports/
+
 ├── dashboard/
+
 └── docs/
 
 Development Status
