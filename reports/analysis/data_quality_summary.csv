@@ -1,0 +1,21 @@
+Check,Count
+Missing Data,700810
+Duplicated Records,0
+zero and negetive duration,870
+1 minute,2933099
+bitween 1 to 5 minute duraion,28783
+bitween 5 to 20 minute duration,346
+above 25 minute duration,15
+zero and negative passengers,31465
+1 to 5 passengers,2770584
+above 6 passengers,22413
+negative distance,60371
+zero distance,0
+between 0 to 100 distance,2904194
+above 500 distance,59
+negative fare,37448
+zero fare,893
+posetive fare,2926283
+negative total amount,35504
+zero total amount,416
+above 1000 total amount,62
